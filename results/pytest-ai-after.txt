@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0 -- /home/jmlu/MySecretBase/SWE_t&q/Lab14/lab14-ai-qa/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/jmlu/MySecretBase/SWE_t&q/Lab14/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 20 items
+
+tests_ai/test_validators.py::test_valid_email_is_accepted[basic-address] PASSED [  5%]
+tests_ai/test_validators.py::test_valid_email_is_accepted[dot-in-local-and-domain] PASSED [ 10%]
+tests_ai/test_validators.py::test_valid_email_is_accepted[multiple-domain-dots] PASSED [ 15%]
+tests_ai/test_validators.py::test_valid_email_is_accepted[subdomain-of-blocked-domain] PASSED [ 20%]
+tests_ai/test_validators.py::test_invalid_email_is_rejected[missing-at] PASSED [ 25%]
+tests_ai/test_validators.py::test_invalid_email_is_rejected[multiple-at-signs] PASSED [ 30%]
+tests_ai/test_validators.py::test_invalid_email_is_rejected[dot-only-in-local-part] PASSED [ 35%]
+tests_ai/test_validators.py::test_invalid_email_is_rejected[empty-local-part] PASSED [ 40%]
+tests_ai/test_validators.py::test_invalid_email_is_rejected[blocked-domain] PASSED [ 45%]
+tests_ai/test_validators.py::test_email_with_leading_domain_dot_is_accepted PASSED [ 50%]
+tests_ai/test_validators.py::test_uppercase_spelling_of_blocked_domain_is_accepted PASSED [ 55%]
+tests_ai/test_validators.py::test_password_strength[empty] PASSED        [ 60%]
+tests_ai/test_validators.py::test_password_strength[length-7-with-letter-and-digit] PASSED [ 65%]
+tests_ai/test_validators.py::test_password_strength[length-8-letters-only] PASSED [ 70%]
+tests_ai/test_validators.py::test_password_strength[length-8-digits-only] PASSED [ 75%]
+tests_ai/test_validators.py::test_password_strength[length-8-symbols-only] PASSED [ 80%]
+tests_ai/test_validators.py::test_password_strength[length-8-with-letter-and-digit] PASSED [ 85%]
+tests_ai/test_validators.py::test_password_strength[length-8-with-one-letter-one-digit] PASSED [ 90%]
+tests_ai/test_validators.py::test_password_strength[length-9-letters-only] PASSED [ 95%]
+tests_ai/test_validators.py::test_password_strength[length-9-with-letter-and-digit] PASSED [100%]
+
+============================== 20 passed in 0.01s ==============================
