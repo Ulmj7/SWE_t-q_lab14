@@ -7,7 +7,7 @@
 ## AI-д өгсөн prompt
 
 ```text
-Lab14 Ажил 2. Read /home/jmlu/MySecretBase/SWE_t&q/Lab14/lab14-ai-qa/validators.py in full; its docstring is normative. Generate baseline pytest tests in /home/jmlu/MySecretBase/SWE_t&q/Lab14/lab14-ai-qa/tests_ai/test_validators.py: when code disagrees, test specification, including the three explicit discrepancies, valid and invalid cases, password boundaries. For ambiguous a@.com and A@TEST.COM, choose and document interpretations. Record exact prompt, actual model/date and AI response/assumptions in /home/jmlu/MySecretBase/SWE_t&q/Lab14/lab14-ai-qa/prompts/ajil2.md. Do not edit validators.py, run commands other than file reads/writes, or commit. Notify lead when the test draft is ready; leave code-only experiment to lead.
+Lab14 Ажил 2. Read lab14-ai-qa/validators.py in full; its docstring is normative. Generate baseline pytest tests in lab14-ai-qa/tests_ai/test_validators.py: when code disagrees, test specification, including the three explicit discrepancies, valid and invalid cases, password boundaries. For ambiguous a@.com and A@TEST.COM, choose and document interpretations. Record exact prompt, actual model/date and AI response/assumptions in lab14-ai-qa/prompts/ajil2.md. Do not edit validators.py, run commands other than file reads/writes, or commit. Notify lead when the test draft is ready; leave code-only experiment to lead.
 ```
 
 Prompt-д заасан `validators.py`-г docstring болон хэрэгжүүлэлттэй нь бүтнээр уншсан. Доорх нь тест бичих үеийн файл юм.
@@ -70,9 +70,17 @@ AI-ийн үүсгэсэн 20 кейсийг [tests_ai/test_validators.py](../te
 | --- | --- | --- |
 | `a@.com` | `True` | Домэйнд дор хаяж нэг цэг байна. Спецификаци цэгийн байрлал болон цэгийн хоёр талын утгыг заагаагүй тул цэг байгааг шалгах дүрмийг хэрэглэв. |
 | `A@TEST.COM` | `True` | Спецификаци том, жижиг үсгийг адилтгах эсэхийг заагаагүй тул хоригийг `test.com` гэсэн яг тэр бичлэгт хэрэглэв. Том, жижиг үсгийг адилтгавал энэ кейсийн хүлээлт `False` болно. |
-# Exact prompt
 
-Generate pytest regression tests from ONLY the two implementations copied below. Don't read any other files or infer external requirements. Record exact prompt and your original rationale in /home/jmlu/MySecretBase/SWE_t&q/Lab14/lab14-ai-qa/.code-only-prompt.md and tests in /home/jmlu/MySecretBase/SWE_t&q/Lab14/lab14-ai-qa/tests_ai_code_only/test_validators_code_only.py. Tests should import validators. Do not commit or modify anything else.
+## Зөвхөн код өгсөн туршилт
+
+- Туслах: Cindy (Codex, Orca worker)
+- Загвар: gpt-6.2-sol
+- Огноо: 2026-12-15
+- Үүсгэсэн тест: [test_validators_code_only.py](../tests_ai_code_only/test_validators_code_only.py)
+
+### Exact prompt
+
+Generate pytest regression tests from ONLY the two implementations copied below. Don't read any other files or infer external requirements. Record exact prompt and your original rationale in lab14-ai-qa/.code-only-prompt.md and tests in lab14-ai-qa/tests_ai_code_only/test_validators_code_only.py. Tests should import validators. Do not commit or modify anything else.
 
 ```python
 def is_valid_email(email):
