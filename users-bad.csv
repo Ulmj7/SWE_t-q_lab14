@@ -1,0 +1,10 @@
+name,email,age,country,role
+Fixture One,sample-one@example.com,25,MN,viewer
+Fixture Two,sample-one@example.com,38,JP,editor
+Fixture Three,invalid-email,21,MN,viewer
+Fixture Four,sample-four@example.com,0,KR,viewer
+Fixture Five,sample-five@example.com,120,CA,editor
+Fixture Six,sample-six@example.com,37,,viewer
+Fixture Seven,sample-seven@example.com,1,DE,editor
+Fixture Eight,sample-eight@example.com,119,MN,viewer
+Fixture Nine,sample-nine@example.com,twenty,US,viewer
