@@ -1,6 +1,6 @@
 # Ажил 2 — спецификацид тулгуурласан pytest тест
 
-- AI туслах — Cindy (Codex)
+- AI туслах — Codex
 - Загвар — OpenAI gpt-6.2-sol
 - Огноо — 2026-12-15
 
@@ -73,7 +73,7 @@ AI-ийн үүсгэсэн 20 кейсийг [tests_ai/test_validators.py](../te
 
 ## Зөвхөн код өгсөн туршилт
 
-- Туслах: Cindy (Codex, Orca worker)
+- Туслах — Codex (Orca worker)
 - Загвар: gpt-6.2-sol
 - Огноо: 2026-12-15
 - Үүсгэсэн тест: [test_validators_code_only.py](../tests_ai_code_only/test_validators_code_only.py)
@@ -105,3 +105,14 @@ def password_strength(pw):
 
 - For `is_valid_email`, cover missing `@`, the rejected suffix, and accepted inputs. Inputs with uppercase letters or a trailing space in the suffix region pin down the literal comparison. An input containing `@test.com` before the end checks the suffix position. A bare `@` and an address with two `@` characters capture how the initial containment check behaves.
 - For `password_strength`, use a seven-character mixed password to exercise the length check before character classification. At length eight, cover all four combinations of digit and letter presence. A longer mixed password checks that the threshold continues to permit `strong` above eight. Unicode examples pin down the use of `str.isdigit()` and `str.isalpha()`.
+
+## Давтан шалгалт — 2026-12-17
+
+Python 3.14.10, pytest 9.2.0 орчинд хоёр багцыг тус тусад нь ажиллуулав. Анхны хувилбарыг шалгахдаа дээр хадгалсан Starter кодыг тухайн pytest процессын `validators` модуль болгон ачаалсан. Засварласан хувилбарын шалгалтад репозиторын `validators.py`-г ашигласан.
+
+| Тестийн багц | Starter | Засварласан код |
+| --- | --- | --- |
+| Спецификацитай `tests_ai/test_validators.py` | 17 амжилттай, 3 унасан | 20 амжилттай |
+| Зөвхөн кодоор гаргасан `tests_ai_code_only/test_validators_code_only.py` | 20 амжилттай | 18 амжилттай, 2 унасан |
+
+Starter дээр унасан гурван кейс нь `a@b@c.com`, `a.b@com`, `@b.co` байлаа. И-мэйлд нэг `@` шаардах, локал хэсэг хоосон эсэхийг шалгах, домэйн хэсэгт цэг шаардах гэсэн засваруудыг тус бүр баталсан. Кодод тулгуурласан тестийн `@` болон `alice@@example.com` кейсүүд Starter-ийн хүлээлтээр `True` гэж үзсэн тул засварын дараа унасан. Энэ хоёр хүлээлт docstring-ийн шаардлагатай зөрсөн. Нууц үгийн кейсүүд хоёр хувилбарт амжилттай байсан.
