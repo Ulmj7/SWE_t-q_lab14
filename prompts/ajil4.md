@@ -8,7 +8,7 @@ CSV хэлбэрээр яг 20 мөр, name,email,age,country,role багана�
 
 ## Туслах, загвар, огноо
 
-- Туслах: Cindy (Claude Code, Claude Agent SDK), Orca worker
+- Туслах: Claude Code (Claude Agent SDK), Orca worker
 - Загвар: Claude Sonnet 5.5 (`claude-sonnet-5-5`)
 - Огноо: 2026-12-15
 - Тэмдэглэл: prompt нь Orca Lead-ийн даалгавар дотор ирсэн. Хариуг нэг удаа үүсгэж, засаагүй.
