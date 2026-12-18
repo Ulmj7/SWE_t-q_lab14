@@ -2,7 +2,7 @@
 
 | Талбар | Утга |
 |---|---|
-| Assistant | Claude Code (Cindy орчинд, Claude Agent SDK) |
+| Assistant | Claude Code (Claude Agent SDK) |
 | Model | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
 | Огноо | 2026-12-15 |
 
