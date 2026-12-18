@@ -1,8 +1,6 @@
 
 Running 1 test using 1 worker
 
-(node:172438) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
-(Use `node --trace-warnings ...` to show where the warning was created)
-  ✓  1 [chromium] › tests_pw/login.spec.ts:12:5 › id локатор — demo-v1.html (123ms)
+  ✓  1 [chromium] › tests_pw/login.spec.ts:12:5 › id локатор — demo-v1.html (529ms)
 
-  1 passed (423ms)
+  1 passed (1.0s)

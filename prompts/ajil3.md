@@ -1,6 +1,6 @@
 # Ажил 3 — эвдэрсэн локаторыг солих (AI-ийн ноорог)
 
-- **Туслах:** Cindy (Claude Code, Orca worker)
+- **Туслах:** Claude Code (Orca worker)
 - **Загвар:** Claude Sonnet 5.5 (`claude-sonnet-5-5`)
 - **Огноо:** 2026-12-15
 - **Өгсөн орц:** зөвхөн `demo-v2.html` (статик жишиг DOM)
